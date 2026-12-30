@@ -1,0 +1,49 @@
+{"threshold": 2, "scenarios": ["A", "B", "C", "E"], "tp": 3, "fp": 1, "fn": 0, "tn": 2, "precision": 0.75, "recall": 1.0, "fpr": 0.3333333333333333, "f1": 0.8571428571428571, "accuracy": 0.8333333333333334}
+{"threshold": 3, "scenarios": ["A", "B", "E"], "tp": 2, "fp": 1, "fn": 1, "tn": 2, "precision": 0.6666666666666666, "recall": 0.6666666666666666, "fpr": 0.3333333333333333, "f1": 0.6666666666666666, "accuracy": 0.6666666666666666}
+{"threshold": 5, "scenarios": ["E"], "tp": 1, "fp": 0, "fn": 2, "tn": 3, "precision": 1.0, "recall": 0.3333333333333333, "fpr": 0.0, "f1": 0.5, "accuracy": 0.6666666666666666}
+Default threshold evidence:
+[
+  {
+    "scenario": "A",
+    "user": "analyst-a",
+    "source_ip": "192.0.2.10",
+    "success_id": "A-05",
+    "timestamp": "2026-01-01T10:01:20+00:00",
+    "failure_ids": [
+      "A-01",
+      "A-02",
+      "A-03",
+      "A-04"
+    ],
+    "failure_count": 4
+  },
+  {
+    "scenario": "B",
+    "user": "student-b",
+    "source_ip": "192.0.2.11",
+    "success_id": "B-04",
+    "timestamp": "2026-01-01T11:00:50+00:00",
+    "failure_ids": [
+      "B-01",
+      "B-02",
+      "B-03"
+    ],
+    "failure_count": 3
+  },
+  {
+    "scenario": "E",
+    "user": "admin-e",
+    "source_ip": "192.0.2.14",
+    "success_id": "E-06",
+    "timestamp": "2026-01-01T14:01:00+00:00",
+    "failure_ids": [
+      "E-01",
+      "E-02",
+      "E-03",
+      "E-04",
+      "E-05"
+    ],
+    "failure_count": 5
+  }
+]
+SHA256 source: c1a960e19acb7fc5ab11b161c00003a31f2b45958192d0e9a3862bcf591191eb

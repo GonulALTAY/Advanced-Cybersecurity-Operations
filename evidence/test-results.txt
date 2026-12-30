@@ -1,0 +1,21 @@
+test_bad_ip (test_detection.DetectionTests.test_bad_ip) ... ok
+test_default (test_detection.DetectionTests.test_default) ... ok
+test_digest (test_detection.DetectionTests.test_digest) ... ok
+test_duplicate (test_detection.DetectionTests.test_duplicate) ... ok
+test_empty_metrics (test_detection.DetectionTests.test_empty_metrics) ... ok
+test_invalid_threshold (test_detection.DetectionTests.test_invalid_threshold) ... ok
+test_metrics (test_detection.DetectionTests.test_metrics) ... ok
+test_naive_timestamp (test_detection.DetectionTests.test_naive_timestamp) ... ok
+test_no_double_count (test_detection.DetectionTests.test_no_double_count) ... ok
+test_order (test_detection.DetectionTests.test_order) ... ok
+test_separate_users (test_detection.DetectionTests.test_separate_users) ... ok
+test_short_window (test_detection.DetectionTests.test_short_window) ... ok
+test_source_separation (test_detection.DetectionTests.test_source_separation) ... ok
+test_threshold (test_detection.DetectionTests.test_threshold) ... ok
+test_unknown_label (test_detection.DetectionTests.test_unknown_label) ... ok
+test_window (test_detection.DetectionTests.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.003s
+
+OK

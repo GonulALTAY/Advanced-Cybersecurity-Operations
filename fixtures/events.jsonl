@@ -1,0 +1,25 @@
+{"event_id": "A-01", "scenario": "A", "timestamp": "2026-01-01T10:00:00+00:00", "event_type": "auth_failure", "user": "analyst-a", "source_ip": "192.0.2.10"}
+{"event_id": "A-02", "scenario": "A", "timestamp": "2026-01-01T10:00:20+00:00", "event_type": "auth_failure", "user": "analyst-a", "source_ip": "192.0.2.10"}
+{"event_id": "A-03", "scenario": "A", "timestamp": "2026-01-01T10:00:40+00:00", "event_type": "auth_failure", "user": "analyst-a", "source_ip": "192.0.2.10"}
+{"event_id": "A-04", "scenario": "A", "timestamp": "2026-01-01T10:01:00+00:00", "event_type": "auth_failure", "user": "analyst-a", "source_ip": "192.0.2.10"}
+{"event_id": "A-05", "scenario": "A", "timestamp": "2026-01-01T10:01:20+00:00", "event_type": "auth_success", "user": "analyst-a", "source_ip": "192.0.2.10"}
+{"event_id": "A-context-1", "scenario": "A", "timestamp": "2026-01-01T10:01:40+00:00", "event_type": "network_flow", "user": "analyst-a", "source_ip": "192.0.2.10", "context": "Synthetic observation; requires independent verification"}
+{"event_id": "A-context-2", "scenario": "A", "timestamp": "2026-01-01T10:02:00+00:00", "event_type": "endpoint_observation", "user": "analyst-a", "source_ip": "192.0.2.10", "context": "Synthetic observation; requires independent verification"}
+{"event_id": "B-01", "scenario": "B", "timestamp": "2026-01-01T11:00:00+00:00", "event_type": "auth_failure", "user": "student-b", "source_ip": "192.0.2.11"}
+{"event_id": "B-02", "scenario": "B", "timestamp": "2026-01-01T11:00:20+00:00", "event_type": "auth_failure", "user": "student-b", "source_ip": "192.0.2.11"}
+{"event_id": "B-03", "scenario": "B", "timestamp": "2026-01-01T11:00:40+00:00", "event_type": "auth_failure", "user": "student-b", "source_ip": "192.0.2.11"}
+{"event_id": "B-04", "scenario": "B", "timestamp": "2026-01-01T11:00:50+00:00", "event_type": "auth_success", "user": "student-b", "source_ip": "192.0.2.11"}
+{"event_id": "C-01", "scenario": "C", "timestamp": "2026-01-01T12:00:00+00:00", "event_type": "auth_failure", "user": "operator-c", "source_ip": "192.0.2.12"}
+{"event_id": "C-02", "scenario": "C", "timestamp": "2026-01-01T12:00:30+00:00", "event_type": "auth_failure", "user": "operator-c", "source_ip": "192.0.2.12"}
+{"event_id": "C-03", "scenario": "C", "timestamp": "2026-01-01T12:00:40+00:00", "event_type": "auth_success", "user": "operator-c", "source_ip": "192.0.2.12"}
+{"event_id": "D-01", "scenario": "D", "timestamp": "2026-01-01T13:00:20+00:00", "event_type": "auth_success", "user": "student-d", "source_ip": "192.0.2.13"}
+{"event_id": "E-01", "scenario": "E", "timestamp": "2026-01-01T14:00:00+00:00", "event_type": "auth_failure", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "E-02", "scenario": "E", "timestamp": "2026-01-01T14:00:10+00:00", "event_type": "auth_failure", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "E-03", "scenario": "E", "timestamp": "2026-01-01T14:00:20+00:00", "event_type": "auth_failure", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "E-04", "scenario": "E", "timestamp": "2026-01-01T14:00:30+00:00", "event_type": "auth_failure", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "E-05", "scenario": "E", "timestamp": "2026-01-01T14:00:40+00:00", "event_type": "auth_failure", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "E-06", "scenario": "E", "timestamp": "2026-01-01T14:01:00+00:00", "event_type": "auth_success", "user": "admin-e", "source_ip": "192.0.2.14"}
+{"event_id": "F-01", "scenario": "F", "timestamp": "2026-01-01T15:00:00+00:00", "event_type": "auth_failure", "user": "student-f", "source_ip": "192.0.2.15"}
+{"event_id": "F-02", "scenario": "F", "timestamp": "2026-01-01T15:00:20+00:00", "event_type": "auth_failure", "user": "student-f", "source_ip": "192.0.2.15"}
+{"event_id": "F-03", "scenario": "F", "timestamp": "2026-01-01T15:00:40+00:00", "event_type": "auth_failure", "user": "student-f", "source_ip": "192.0.2.15"}
+{"event_id": "F-04", "scenario": "F", "timestamp": "2026-01-01T15:11:40+00:00", "event_type": "auth_success", "user": "student-f", "source_ip": "192.0.2.15"}
